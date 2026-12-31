@@ -75,3 +75,13 @@ current codebase:
 - Authorization/approval workflow for scan targets.
 - Whether defensive deception concepts should remain governance-only or become
   runtime features.
+
+## Definition of pushed to production
+
+- **Release target:** Authorized defensive scanner tool.
+- **Acceptance:** Clean install, deterministic authorized fixture scan, failure handling and scope enforcement.
+- **Existing release route:** Existing CI and tool installation.
+- **Unresolved gate at 2026-12-31 audit:** No arbitrary network targets; runtime proof. This is a gap to verify, not a task assignment or grant.
+- **Evidence:** reviewed exact revision, required CI and approvals, immutable artifact or version, destination/audience, installed or published readback, real scoped consumer verification where applicable, and rollback or restore evidence. Record the receipt and next action on the existing [Dream.OS Command Desk](https://github.com/Victor-Dixon/DreamVault/issues/487). Source merge is not deployment; a readiness file or workflow is not runtime proof.
+- **Existing readiness contract:** [PRODUCTION_READINESS.md](PRODUCTION_READINESS.md). Its stricter holds and approval boundaries remain in force.
+- **Planning:** [MASTER_TASK_LIST.md](MASTER_TASK_LIST.md) and [NEXT_UP.md](NEXT_UP.md). Use the existing authoritative owner/lease; this section does not create a new queue.
